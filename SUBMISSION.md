@@ -2,15 +2,29 @@
 
 ## Live app
 
-Pending public Render deployment.
+**https://scopeflow-volopay.onrender.com**
+
+Test brief:
+**https://scopeflow-volopay.onrender.com/brief/519495c1-56a5-40d0-84f8-4e8735b38099**
+
+No login is required.
 
 ## MCP link
 
-Pending public Render deployment:
-
 ```text
-https://YOUR-SCOPEFLOW-DOMAIN/mcp
+https://scopeflow-volopay.onrender.com/mcp
 ```
+
+Verified tools:
+
+- `list_briefs`
+- `get_brief`
+- `create_brief`
+- `update_brief`
+
+## Source repository
+
+**https://github.com/naineysaripudi/scopeflow-volopay**
 
 ## Video
 

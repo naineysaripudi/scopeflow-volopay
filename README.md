@@ -11,6 +11,12 @@ npm start
 
 Open `http://localhost:3000`.
 
+## Public assignment deployment
+
+- Live app: https://scopeflow-volopay.onrender.com
+- MCP endpoint: https://scopeflow-volopay.onrender.com/mcp
+- Source: https://github.com/naineysaripudi/scopeflow-volopay
+
 ## Connect Claude through MCP
 
 ### Claude Desktop / local stdio
