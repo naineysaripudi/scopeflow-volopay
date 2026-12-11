@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ScopeFlow — Project briefs, ready to share</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="/" aria-label="ScopeFlow home">
+      <span class="brand-mark">S</span>
+      <span>ScopeFlow</span>
+    </a>
+    <button class="new-button" id="newBrief">＋ New brief</button>
+    <div class="sidebar-label">PROJECTS</div>
+    <nav id="briefList" class="brief-list"></nav>
+    <div class="sidebar-footer">
+      <span class="status-dot"></span>
+      <span>MCP connected</span>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="breadcrumbs"><span id="breadcrumbClient">Projects</span><span class="chevron">/</span><strong id="breadcrumbTitle">Brief</strong></div>
+      <div class="actions">
+        <button class="icon-button" id="shareButton" title="Copy share link">↗</button>
+        <button class="icon-button" id="printButton" title="Print or save PDF">⇩</button>
+        <button class="primary-button" id="saveButton">Save changes</button>
+      </div>
+    </header>
+
+    <div class="content">
+      <div class="document">
+        <div class="document-meta">
+          <span class="eyebrow">PROJECT BRIEF</span>
+          <select id="status" class="status-select">
+            <option>Draft</option>
+            <option>In review</option>
+            <option>Approved</option>
+          </select>
+        </div>
+
+        <input class="title-input" id="title" value="" placeholder="Untitled project" aria-label="Project title">
+        <input class="client-input" id="client" value="" placeholder="Client name" aria-label="Client name">
+
+        <section class="section">
+          <label>Overview</label>
+          <textarea id="summary" rows="4" placeholder="Describe the project, the customer, and the desired outcome."></textarea>
+        </section>
+
+        <section class="section two-column">
+          <div>
+            <label>Project details</label>
+            <div class="detail-row"><span>Timeline</span><input id="timeline" placeholder="e.g. 8 weeks"></div>
+            <div class="detail-row"><span>Budget</span><input id="budget" placeholder="e.g. $12,000"></div>
+          </div>
+          <div>
+            <label>Constraints</label>
+            <textarea id="constraints" rows="5" placeholder="Dependencies, technical limits, launch dates..."></textarea>
+          </div>
+        </section>
+
+        <section class="section">
+          <label>Objectives</label>
+          <div id="objectives" class="editable-list"></div>
+          <button class="add-row" data-list="objectives">＋ Add objective</button>
+        </section>
+
+        <section class="section">
+          <label>Deliverables</label>
+          <div id="deliverables" class="editable-list"></div>
+          <button class="add-row" data-list="deliverables">＋ Add deliverable</button>
+        </section>
+
+        <footer class="document-footer">
+          <span>Created with ScopeFlow</span>
+          <span id="updatedAt"></span>
+        </footer>
+      </div>
+    </div>
+  </main>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

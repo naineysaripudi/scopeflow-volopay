@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: scopeflow
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PUBLIC_URL
+        fromService:
+          name: scopeflow
+          type: web
+          property: host
