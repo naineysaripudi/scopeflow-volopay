@@ -2,11 +2,11 @@
 
 ## 0:00–0:45 — Founder
 
-"Hi, I'm [Name], founder of ScopeFlow. I’m a [role/background], and I've repeatedly seen the same problem: good client work starts with a messy meeting, and too much project value is lost in unclear briefs."
+"Hi, I'm Nainey Saripudi, founder of ScopeFlow. I'm a B.Tech CSE student at SRM University AP, graduating in 2027, with a minor in E-Commerce. I've built full-stack applications, AI-assisted tools, and data systems, and my experience ranges from a real-time MERN chat app to an AI multilingual transcription system and a RAG-based IT-runbook assistant."
 
 ## 0:45–1:15 — Best work
 
-"Earlier, I [describe one real achievement]. It delivered [number/result], and showed me that clear requirements and fast handoffs create measurable value."
+"One project management problem I saw firsthand was leading university sports events. More than 2,500 students participated, and I handled the budget across many people and reimbursement bills. The difficult part was capturing costs accurately and keeping every piece of evidence organized. That experience taught me that the hard part is not the meeting or the transaction itself—it is turning messy information into a clear, approved record."
 
 ## 1:15–2:15 — The business
 

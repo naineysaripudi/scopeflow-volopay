@@ -28,7 +28,8 @@ Verified tools:
 
 ## Video
 
-The pitch script is in [PITCH.md](./PITCH.md).
+The personalized pitch script is in [PITCH.md](./PITCH.md).
+Detailed recording steps are in [RECORDING.md](./RECORDING.md).
 
 ### Recording checklist
 
